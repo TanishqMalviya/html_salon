@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aura & Grace Salon | Our Stylists</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="stylists">
+
+  <nav class="navbar">
+   <a href="index.html" class="logo">
+  <img src="logo.png" alt="Aura & Grace Salon" style="height: 36px; vertical-align: middle;" />
+  Aura & Grace Salon
+</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Services Menu</a></li>
+      <li><a href="stylists.html" class="active">Our Stylists</a></li>
+      <li><a href="booking.html">Book & My Appointments</a></li>
+      <li id="authNavSlot"><a href="login.html">Login / Sign Up</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <div class="section-header">
+      <h2>Meet Our Specialists</h2>
+      <p>Inspect stylist portfolios, check verified customer ratings, and select your preferred specialist.</p>
+    </div>
+
+    <div class="grid" id="stylistsGrid"></div>
+  </main>
+
+  <div class="modal-backdrop" id="portfolioModal">
+    <div class="modal-box">
+      <button class="close-modal" id="closeModalBtn">&times;</button>
+      <h3 id="modalStylistName">Stylist Name</h3>
+      <p id="modalStylistRole" style="color: var(--text-muted); margin-bottom: 0.5rem;"></p>
+      <div class="rating" id="modalStylistRating"></div>
+
+      <h4 style="margin-top: 1rem;">Recent Lookbook Work</h4>
+      <div class="portfolio-gallery" id="modalGallery"></div>
+
+      <h4>Verified Client Reviews</h4>
+      <div id="modalReviews"></div>
+
+      <div style="margin-top: 1.4rem; text-align: right;">
+        <a href="booking.html" id="modalBookLink" class="btn btn-primary">Book with Stylist →</a>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 Aura & Grace Beauty Salon & Spa • Open Daily: 9:30 AM – 8:30 PM</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

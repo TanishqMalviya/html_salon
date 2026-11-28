@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aura & Grace — Client Sign In</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="login">
+
+  <nav class="navbar">
+    <a href="index.html" class="brand-logo">
+      <span class="brand-emblem">🪷</span>
+      <span class="brand-text">
+        <span class="brand-title">Aura & Grace</span>
+        <span class="brand-subtitle">Beauty Salon & Spa</span>
+      </span>
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Service Menu</a></li>
+      <li><a href="stylists.html">Our Stylists</a></li>
+      <li><a href="login.html" class="active">Sign In / Register</a></li>
+    </ul>
+  </nav>
+
+  <main class="auth-wrapper">
+    <div class="auth-card">
+      <div class="auth-tabs">
+        <button type="button" class="auth-tab active" id="showLoginTab">Sign In</button>
+        <button type="button" class="auth-tab" id="showRegisterTab">Create Account</button>
+      </div>
+
+      <!-- Sign In Form -->
+      <form id="loginForm">
+        <span class="eyebrow">Client Portal</span>
+        <h2 style="margin-bottom: 0.4rem;">Welcome Back</h2>
+        <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1.3rem;">
+          Sign in to reserve your styling chair and view your personal appointments.
+        </p>
+
+        <div class="form-group">
+          <label for="loginEmail">Email Address</label>
+          <input type="email" id="loginEmail" class="form-control" value="riya@example.com" required />
+        </div>
+
+        <div class="form-group">
+          <label for="loginPassword">Password</label>
+          <input type="password" id="loginPassword" class="form-control" value="123456" required />
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Sign In to Account</button>
+        <p class="demo-hint">Demo Client: <strong>riya@example.com</strong> / <strong>123456</strong></p>
+      </form>
+
+      <!-- Register Form -->
+      <form id="registerForm" style="display: none;">
+        <span class="eyebrow">New Client</span>
+        <h2 style="margin-bottom: 0.4rem;">Create Account</h2>
+        <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1.3rem;">
+          Register once to manage all your hair, spa, and bridal bookings.
+        </p>
+
+        <div class="form-group">
+          <label for="regName">Full Name</label>
+          <input type="text" id="regName" class="form-control" placeholder="e.g., Anjali Verma" required />
+        </div>
+
+        <div class="form-group">
+          <label for="regPhone">Mobile Number</label>
+          <input type="tel" id="regPhone" class="form-control" placeholder="10-digit mobile number" pattern="[0-9]{10}" required />
+        </div>
+
+        <div class="form-group">
+          <label for="regEmail">Email Address</label>
+          <input type="email" id="regEmail" class="form-control" placeholder="you@example.com" required />
+        </div>
+
+        <div class="form-group">
+          <label for="regPassword">Create Password</label>
+          <input type="password" id="regPassword" class="form-control" minlength="4" placeholder="Minimum 4 characters" required />
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Create Account & Continue</button>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 Aura & Grace Beauty Salon & Spa • Open Daily: 10:00 AM – 08:30 PM</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

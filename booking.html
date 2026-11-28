@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aura & Grace — Book Slot & Schedule Manager</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="booking">
+
+  <nav class="navbar">
+    <a href="index.html" class="brand-logo">
+      <span class="brand-emblem">🪷</span>
+      <span class="brand-text">
+        <span class="brand-title">Aura & Grace</span>
+        <span class="brand-subtitle">Beauty Salon & Spa</span>
+      </span>
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Service Menu</a></li>
+      <li><a href="stylists.html">Our Stylists</a></li>
+      <li><a href="booking.html" class="active">Book Slot</a></li>
+      <li><a href="#scheduleSection">Schedule Manager</a></li>
+    </ul>
+
+    <div class="nav-actions" id="navActions"></div>
+  </nav>
+
+  <main class="container">
+    <div class="section-header">
+      <span class="eyebrow">Chair Reservation</span>
+      <h2>Book Your Styling Chair</h2>
+      <p>Booked slots are automatically locked per stylist and date to prevent double-booking.</p>
+    </div>
+
+    <div class="booking-layout">
+      <!-- Booking Form -->
+      <form class="panel" id="bookingForm">
+        <div class="form-group">
+          <label for="serviceSelect">1. Choose Salon Service</label>
+          <select id="serviceSelect" class="form-control" required></select>
+        </div>
+
+        <div class="form-group">
+          <label for="stylistSelect">2. Choose Specialist</label>
+          <select id="stylistSelect" class="form-control" required></select>
+        </div>
+
+        <div class="form-group">
+          <label for="dateInput">3. Select Appointment Date</label>
+          <input type="date" id="dateInput" class="form-control" required />
+        </div>
+
+        <div class="form-group">
+          <label>4. Select Available Styling Slot</label>
+          <div id="slotsContainer"></div>
+        </div>
+
+        <div class="form-group">
+          <label for="customerName">Logged-In Client Name</label>
+          <input type="text" id="customerName" class="form-control" readonly />
+        </div>
+
+        <div class="form-group">
+          <label for="customerPhone">Registered Mobile Number</label>
+          <input type="tel" id="customerPhone" class="form-control" readonly />
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Confirm Chair Reservation</button>
+      </form>
+
+      <!-- Live Appointment Slip -->
+      <aside class="panel">
+        <span class="eyebrow">Summary Receipt</span>
+        <h3 style="margin-bottom: 1rem; font-size: 1.4rem;">Appointment Slip</h3>
+        <div class="slip-row">
+          <span>Client:</span>
+          <strong id="slipCustomer">—</strong>
+        </div>
+        <div class="slip-row">
+          <span>Service:</span>
+          <strong id="slipService">—</strong>
+        </div>
+        <div class="slip-row">
+          <span>Specialist:</span>
+          <strong id="slipStylist">—</strong>
+        </div>
+        <div class="slip-row">
+          <span>Date:</span>
+          <strong id="slipDate">—</strong>
+        </div>
+        <div class="slip-row">
+          <span>Time Slot:</span>
+          <strong id="slipSlot" style="color: var(--primary-dark);">Not selected</strong>
+        </div>
+        <div class="slip-row">
+          <span>Est. Duration:</span>
+          <strong id="slipDuration">—</strong>
+        </div>
+        <div class="slip-row" style="font-size: 1.1rem; margin-top: 0.6rem;">
+          <span>Total Payable:</span>
+          <strong id="slipPrice" style="color: var(--primary-dark);">₹0</strong>
+        </div>
+      </aside>
+    </div>
+
+    <!-- User-Specific Schedule Manager -->
+    <section class="appointments-section" id="scheduleSection">
+      <div class="section-header">
+        <span class="eyebrow">Personal Schedule Manager</span>
+        <h2 id="myApptHeading">My Scheduled Appointments</h2>
+        <p>Showing reservations linked to your account. Cancelling an appointment immediately frees up that stylist's chair.</p>
+      </div>
+      <div id="appointmentsList"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Aura & Grace Beauty Salon & Spa • Open Daily: 10:00 AM – 08:30 PM</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
